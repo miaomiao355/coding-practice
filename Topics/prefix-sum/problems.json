@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-10T08:05:42.727Z",
+  "updatedAt": "2026-12-10T08:58:37.738Z",
   "problems": [
     {
       "frontendId": "1480",
@@ -23,7 +23,7 @@
           "filename": "1480-running-sum-of-1d-array.py",
           "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.py",
           "sha": "6c1a9ecbbf1039ef0a3bd6274f8aefc924a800a2",
-          "lastSyncedAt": "2026-12-10T08:05:42.727Z"
+          "lastSyncedAt": "2026-12-10T08:58:37.738Z"
         }
       ]
     }
