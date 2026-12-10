@@ -6,7 +6,7 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 3 | 3 | 0 | 0 |
+| 4 | 4 | 0 | 0 |
 
 ## Activity
 
@@ -16,23 +16,27 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-10 | 3 |
+| 2026-12-10 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 2 | 67% |
-| Math | 1 | 33% |
-| Prefix Sum | 1 | 33% |
-| Simulation | 1 | 33% |
+| Array | 3 | 75% |
+| Hash Table | 1 | 25% |
+| Math | 1 | 25% |
+| Prefix Sum | 1 | 25% |
+| Simulation | 1 | 25% |
+| Sorting | 1 | 25% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 2 |
+| [Array](Topics/array/) | 3 |
+| [Hash Table](Topics/hash-table/) | 1 |
 | [Math](Topics/math/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
+| [Sorting](Topics/sorting/) | 1 |
 <!---LeetHub Summary End-->
