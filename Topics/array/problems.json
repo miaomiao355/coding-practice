@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T08:05:42.727Z",
+  "updatedAt": "2026-12-10T08:48:19.692Z",
   "problems": [
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "0217-contains-duplicate/",
+      "readmePath": "0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0217-contains-duplicate.py",
+          "path": "0217-contains-duplicate/0217-contains-duplicate.py",
+          "sha": "933e546136447d04658aaa3c085b18d67b91fb1f",
+          "lastSyncedAt": "2026-12-10T08:48:19.692Z"
+        }
+      ]
+    },
     {
       "frontendId": "1480",
       "title": "Running Sum of 1d Array",
