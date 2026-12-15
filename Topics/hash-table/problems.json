@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T06:42:42.859Z",
+  "updatedAt": "2026-12-15T07:20:05.462Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.py",
           "sha": "0cd1765b51865abc1ff96afc48baa43fa93a140b",
           "lastSyncedAt": "2026-12-15T06:42:42.859Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "problemName": "1207-unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "folderPath": "1207-unique-number-of-occurrences/",
+      "readmePath": "1207-unique-number-of-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1207-unique-number-of-occurrences.py",
+          "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.py",
+          "sha": "d10f1b081f4825d7608580cb51fdc0abef0e327f",
+          "lastSyncedAt": "2026-12-15T07:20:05.462Z"
         }
       ]
     }
