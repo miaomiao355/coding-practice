@@ -5,8 +5,28 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-15T06:42:42.859Z",
+  "updatedAt": "2026-12-15T08:09:46.284Z",
   "problems": [
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0169-majority-element.py",
+          "path": "0169-majority-element/0169-majority-element.py",
+          "sha": "3e0a4bb015f4942bbb888eb97fd7416f9436f83b",
+          "lastSyncedAt": "2026-12-15T08:09:46.284Z"
+        }
+      ]
+    },
     {
       "frontendId": "383",
       "title": "Ransom Note",
