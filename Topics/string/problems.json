@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T04:05:59.214Z",
+  "updatedAt": "2026-12-15T06:42:42.859Z",
   "problems": [
     {
       "frontendId": "242",
@@ -44,6 +44,26 @@
           "path": "0383-ransom-note/0383-ransom-note.py",
           "sha": "00cc81bb67a7939c9e8a0e6744e90d8d68afbfcb",
           "lastSyncedAt": "2026-12-15T04:05:59.214Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "387",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "problemName": "0387-first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+      "folderPath": "0387-first-unique-character-in-a-string/",
+      "readmePath": "0387-first-unique-character-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0387-first-unique-character-in-a-string.py",
+          "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.py",
+          "sha": "0cd1765b51865abc1ff96afc48baa43fa93a140b",
+          "lastSyncedAt": "2026-12-15T06:42:42.859Z"
         }
       ]
     }
