@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T09:01:20.674Z",
+  "updatedAt": "2026-12-15T07:20:05.462Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
           "sha": "54f9e10a59bbc9c8eb5ce336c6ecdc7da7365a1e",
           "lastSyncedAt": "2026-12-14T09:01:20.674Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "problemName": "1207-unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "folderPath": "1207-unique-number-of-occurrences/",
+      "readmePath": "1207-unique-number-of-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1207-unique-number-of-occurrences.py",
+          "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.py",
+          "sha": "d10f1b081f4825d7608580cb51fdc0abef0e327f",
+          "lastSyncedAt": "2026-12-15T07:20:05.462Z"
         }
       ]
     },
