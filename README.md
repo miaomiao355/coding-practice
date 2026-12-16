@@ -6,7 +6,7 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 17 | 17 | 0 | 0 |
+| 18 | 18 | 0 | 0 |
 
 ## Activity
 
@@ -19,18 +19,18 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 | 2026-12-10 | 4 |
 | 2026-12-14 | 2 |
 | 2026-12-15 | 6 |
-| 2026-12-16 | 5 |
+| 2026-12-16 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 11 | 65% |
-| Hash Table | 8 | 47% |
-| Two Pointers | 6 | 35% |
-| Sorting | 5 | 29% |
-| String | 5 | 29% |
-| Counting | 3 | 18% |
+| Array | 12 | 67% |
+| Hash Table | 8 | 44% |
+| Two Pointers | 7 | 39% |
+| Sorting | 5 | 28% |
+| String | 5 | 28% |
+| Counting | 3 | 17% |
 | Binary Search | 1 | 6% |
 | Bit Manipulation | 1 | 6% |
 | Boyer–Moore Majority Vote Algorithm | 1 | 6% |
@@ -40,7 +40,7 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 11 |
+| [Array](Topics/array/) | 12 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -53,5 +53,5 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 5 |
 | [String](Topics/string/) | 5 |
-| [Two Pointers](Topics/two-pointers/) | 6 |
+| [Two Pointers](Topics/two-pointers/) | 7 |
 <!---LeetHub Summary End-->
