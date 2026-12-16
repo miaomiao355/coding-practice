@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T08:49:02.101Z",
+  "updatedAt": "2026-12-16T06:37:17.739Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.py",
           "sha": "933e546136447d04658aaa3c085b18d67b91fb1f",
           "lastSyncedAt": "2026-12-10T08:58:31.754Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "problemName": "0283-move-zeroes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+      "folderPath": "0283-move-zeroes/",
+      "readmePath": "0283-move-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0283-move-zeroes.py",
+          "path": "0283-move-zeroes/0283-move-zeroes.py",
+          "sha": "b3eb7870e4e9367814f25cc9f9c5b83ceda11a93",
+          "lastSyncedAt": "2026-12-16T06:37:17.739Z"
         }
       ]
     },
