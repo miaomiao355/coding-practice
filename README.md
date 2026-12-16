@@ -6,34 +6,35 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 12 | 12 | 0 | 0 |
+| 13 | 13 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 2 days | 3 |
+| 3 days | 3 days | 4 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-10 | 4 |
 | 2026-12-14 | 2 |
 | 2026-12-15 | 6 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 8 | 67% |
-| Hash Table | 8 | 67% |
-| Sorting | 4 | 33% |
-| Counting | 3 | 25% |
-| String | 3 | 25% |
+| Array | 8 | 62% |
+| Hash Table | 8 | 62% |
+| Sorting | 4 | 31% |
+| String | 4 | 31% |
+| Counting | 3 | 23% |
+| Two Pointers | 2 | 15% |
 | Binary Search | 1 | 8% |
 | Bit Manipulation | 1 | 8% |
 | Boyer–Moore Majority Vote Algorithm | 1 | 8% |
 | Divide and Conquer | 1 | 8% |
-| Math | 1 | 8% |
 
 ## Topics
 
@@ -51,6 +52,6 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 | [Queue](Topics/queue/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
-| [String](Topics/string/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 1 |
+| [String](Topics/string/) | 4 |
+| [Two Pointers](Topics/two-pointers/) | 2 |
 <!---LeetHub Summary End-->
