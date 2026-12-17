@@ -6,13 +6,13 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 18 | 18 | 0 | 0 |
+| 19 | 19 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 3 days | 4 |
+| 4 days | 4 days | 5 |
 
 | Date | Problems |
 | --- | ---: |
@@ -20,27 +20,28 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 | 2026-12-14 | 2 |
 | 2026-12-15 | 6 |
 | 2026-12-16 | 6 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 12 | 67% |
-| Hash Table | 8 | 44% |
-| Two Pointers | 7 | 39% |
-| Sorting | 5 | 28% |
-| String | 5 | 28% |
-| Counting | 3 | 17% |
-| Binary Search | 1 | 6% |
-| Bit Manipulation | 1 | 6% |
-| Boyer–Moore Majority Vote Algorithm | 1 | 6% |
-| Divide and Conquer | 1 | 6% |
+| Array | 13 | 68% |
+| Hash Table | 8 | 42% |
+| Two Pointers | 8 | 42% |
+| Sorting | 6 | 32% |
+| String | 5 | 26% |
+| Counting | 3 | 16% |
+| Binary Search | 1 | 5% |
+| Bit Manipulation | 1 | 5% |
+| Boyer–Moore Majority Vote Algorithm | 1 | 5% |
+| Divide and Conquer | 1 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 12 |
+| [Array](Topics/array/) | 13 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -51,7 +52,7 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Queue](Topics/queue/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
-| [Sorting](Topics/sorting/) | 5 |
+| [Sorting](Topics/sorting/) | 6 |
 | [String](Topics/string/) | 5 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 8 |
 <!---LeetHub Summary End-->
