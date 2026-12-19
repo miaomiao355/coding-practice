@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-19T13:47:17.219Z",
+  "updatedAt": "2026-12-19T13:47:50.958Z",
   "problems": [
     {
       "frontendId": "88",
@@ -83,7 +83,7 @@
           "filename": "0242-valid-anagram.py",
           "path": "0242-valid-anagram/0242-valid-anagram.py",
           "sha": "cd5deeefd6d015e36f814f7857292e9c4fc5ba9e",
-          "lastSyncedAt": "2026-12-15T02:23:15.878Z"
+          "lastSyncedAt": "2026-12-19T13:47:50.958Z"
         }
       ]
     },
