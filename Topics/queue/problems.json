@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-19T13:47:37.085Z",
+  "updatedAt": "2026-12-19T14:38:54.276Z",
   "problems": [
     {
       "frontendId": "387",
@@ -24,6 +24,26 @@
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.py",
           "sha": "0cd1765b51865abc1ff96afc48baa43fa93a140b",
           "lastSyncedAt": "2026-12-19T13:47:37.085Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2073",
+      "title": "Time Needed to Buy Tickets",
+      "slug": "time-needed-to-buy-tickets",
+      "problemName": "2073-time-needed-to-buy-tickets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+      "folderPath": "2073-time-needed-to-buy-tickets/",
+      "readmePath": "2073-time-needed-to-buy-tickets/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2073-time-needed-to-buy-tickets.py",
+          "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.py",
+          "sha": "5129038d3c89f8b3371ba7486ae64bfbbf0e5a7c",
+          "lastSyncedAt": "2026-12-19T14:38:54.276Z"
         }
       ]
     }
