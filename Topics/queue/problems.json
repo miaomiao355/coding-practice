@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-19T14:38:54.276Z",
+  "updatedAt": "2026-12-19T15:49:07.218Z",
   "problems": [
     {
       "frontendId": "387",
@@ -24,6 +24,26 @@
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.py",
           "sha": "0cd1765b51865abc1ff96afc48baa43fa93a140b",
           "lastSyncedAt": "2026-12-19T13:47:37.085Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1700",
+      "title": "Number of Students Unable to Eat Lunch",
+      "slug": "number-of-students-unable-to-eat-lunch",
+      "problemName": "1700-number-of-students-unable-to-eat-lunch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/",
+      "folderPath": "1700-number-of-students-unable-to-eat-lunch/",
+      "readmePath": "1700-number-of-students-unable-to-eat-lunch/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1700-number-of-students-unable-to-eat-lunch.py",
+          "path": "1700-number-of-students-unable-to-eat-lunch/1700-number-of-students-unable-to-eat-lunch.py",
+          "sha": "6b482ce9ea599ec803e94493d9d51092869ce85b",
+          "lastSyncedAt": "2026-12-19T15:49:07.218Z"
         }
       ]
     },
