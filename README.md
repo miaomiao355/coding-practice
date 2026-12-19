@@ -6,13 +6,13 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 23 | 23 | 0 | 0 |
+| 24 | 24 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 5 days | 6 |
+| 6 days | 6 days | 7 |
 
 | Date | Problems |
 | --- | ---: |
@@ -22,27 +22,28 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 | 2026-12-16 | 6 |
 | 2026-12-17 | 3 |
 | 2026-12-18 | 2 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 14 | 61% |
-| Two Pointers | 9 | 39% |
-| Hash Table | 8 | 35% |
-| String | 8 | 35% |
-| Sorting | 6 | 26% |
+| Array | 15 | 63% |
+| Two Pointers | 9 | 38% |
+| Hash Table | 8 | 33% |
+| String | 8 | 33% |
+| Sorting | 6 | 25% |
+| Simulation | 4 | 17% |
 | Stack | 4 | 17% |
 | Counting | 3 | 13% |
-| Simulation | 3 | 13% |
+| Queue | 2 | 8% |
 | Binary Search | 1 | 4% |
-| Bit Manipulation | 1 | 4% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 14 |
+| [Array](Topics/array/) | 15 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -52,8 +53,8 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 | [Hash Table](Topics/hash-table/) | 8 |
 | [Math](Topics/math/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
-| [Queue](Topics/queue/) | 1 |
-| [Simulation](Topics/simulation/) | 3 |
+| [Queue](Topics/queue/) | 2 |
+| [Simulation](Topics/simulation/) | 4 |
 | [Sorting](Topics/sorting/) | 6 |
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 8 |
