@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T06:59:43.915Z",
+  "updatedAt": "2026-12-19T13:45:56.010Z",
   "problems": [
     {
       "frontendId": "26",
@@ -144,6 +144,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
           "sha": "54f9e10a59bbc9c8eb5ce336c6ecdc7da7365a1e",
           "lastSyncedAt": "2026-12-14T09:01:20.674Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "844",
+      "title": "Backspace String Compare",
+      "slug": "backspace-string-compare",
+      "problemName": "0844-backspace-string-compare",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/backspace-string-compare/",
+      "folderPath": "0844-backspace-string-compare/",
+      "readmePath": "0844-backspace-string-compare/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0844-backspace-string-compare.py",
+          "path": "0844-backspace-string-compare/0844-backspace-string-compare.py",
+          "sha": "176307387f81d843ceddb79405b556d0cc70d2ec",
+          "lastSyncedAt": "2026-12-19T13:45:56.010Z"
         }
       ]
     },
