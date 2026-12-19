@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T13:46:38.860Z",
+  "updatedAt": "2026-12-19T13:46:43.678Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "0977-squares-of-a-sorted-array.py",
           "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.py",
           "sha": "1100f25a67a6a373c67530afefe686467d30bcd0",
-          "lastSyncedAt": "2026-12-16T08:03:49.052Z"
+          "lastSyncedAt": "2026-12-19T13:46:43.678Z"
         }
       ]
     },
