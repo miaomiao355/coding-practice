@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T13:47:57.618Z",
+  "updatedAt": "2026-12-21T01:42:13.385Z",
   "problems": [
     {
       "frontendId": "26",
@@ -163,7 +163,7 @@
           "filename": "0844-backspace-string-compare.py",
           "path": "0844-backspace-string-compare/0844-backspace-string-compare.py",
           "sha": "176307387f81d843ceddb79405b556d0cc70d2ec",
-          "lastSyncedAt": "2026-12-19T13:45:56.010Z"
+          "lastSyncedAt": "2026-12-21T01:42:13.385Z"
         }
       ]
     },
