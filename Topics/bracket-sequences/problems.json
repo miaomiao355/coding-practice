@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-19T13:46:23.894Z",
+  "updatedAt": "2026-12-21T01:42:36.881Z",
   "problems": [
     {
       "frontendId": "20",
@@ -23,7 +23,7 @@
           "filename": "0020-valid-parentheses.py",
           "path": "0020-valid-parentheses/0020-valid-parentheses.py",
           "sha": "a8c0c5c6cbe07777a8d1ce48d4abab0958644f8c",
-          "lastSyncedAt": "2026-12-19T13:46:23.894Z"
+          "lastSyncedAt": "2026-12-21T01:42:36.881Z"
         }
       ]
     }
