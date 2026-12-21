@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T01:44:30.833Z",
+  "updatedAt": "2026-12-21T02:06:41.182Z",
   "problems": [
     {
       "frontendId": "1",
@@ -244,6 +244,26 @@
           "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.py",
           "sha": "d10f1b081f4825d7608580cb51fdc0abef0e327f",
           "lastSyncedAt": "2026-12-21T01:43:41.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1260",
+      "title": "Shift 2D Grid",
+      "slug": "shift-2d-grid",
+      "problemName": "1260-shift-2d-grid",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shift-2d-grid/",
+      "folderPath": "1260-shift-2d-grid/",
+      "readmePath": "1260-shift-2d-grid/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1260-shift-2d-grid.py",
+          "path": "1260-shift-2d-grid/1260-shift-2d-grid.py",
+          "sha": "f4d3b22895878fa20ff6f0b3ab27f5ab24b58205",
+          "lastSyncedAt": "2026-12-21T02:06:41.182Z"
         }
       ]
     },
