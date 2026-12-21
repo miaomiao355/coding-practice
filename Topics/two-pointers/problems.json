@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T01:42:54.070Z",
+  "updatedAt": "2026-12-21T01:42:58.953Z",
   "problems": [
     {
       "frontendId": "26",
@@ -183,7 +183,7 @@
           "filename": "0977-squares-of-a-sorted-array.py",
           "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.py",
           "sha": "1100f25a67a6a373c67530afefe686467d30bcd0",
-          "lastSyncedAt": "2026-12-19T13:46:43.678Z"
+          "lastSyncedAt": "2026-12-21T01:42:58.953Z"
         }
       ]
     }
