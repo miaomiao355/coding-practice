@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bubble-sort",
+    "name": "Bubble Sort",
+    "tagId": "79848"
+  },
+  "updatedAt": "2026-12-21T02:35:55.927Z",
+  "problems": [
+    {
+      "frontendId": "1051",
+      "title": "Height Checker",
+      "slug": "height-checker",
+      "problemName": "1051-height-checker",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/height-checker/",
+      "folderPath": "1051-height-checker/",
+      "readmePath": "1051-height-checker/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1051-height-checker.py",
+          "path": "1051-height-checker/1051-height-checker.py",
+          "sha": "6b2b94e3d3e9727df5b41b5e4616065747576c07",
+          "lastSyncedAt": "2026-12-21T02:35:55.927Z"
+        }
+      ]
+    }
+  ]
+}
