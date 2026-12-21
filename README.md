@@ -12,7 +12,7 @@ My personal coding journey, covering data structures, algorithms, Python, and so
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 6 days | 7 |
+| 0 days | 6 days | 7 |
 
 | Date | Problems |
 | --- | ---: |
